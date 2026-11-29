@@ -87,7 +87,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "17971d35df34feb6c3a07a97bbfe1922"
   }, {
     "url": "index.html",
-    "revision": "af9aa44125c7308b32777f1a7b766d5b"
+    "revision": "00d2eb65b3b5981ed152973174388f8c"
   }, {
     "url": "icon.svg",
     "revision": "fd61f7f1d498cc83f30fb6d0caceccd2"
@@ -107,7 +107,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/index-Dfx3rk5b.css",
     "revision": null
   }, {
-    "url": "assets/index-DGAvlnQI.js",
+    "url": "assets/index-BfyPb40E.js",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",
@@ -126,7 +126,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "3a5a21a4d407fed19765f406295f67c8"
   }, {
     "url": "manifest.webmanifest",
-    "revision": "0027db33d57e33b3e310d531e2299a33"
+    "revision": "c2995ac4a278d95843bd8fd8c9d68c36"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
