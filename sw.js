@@ -89,10 +89,10 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "index.html",
     "revision": null
   }, {
-    "url": "index-DnsXhjXe.css",
+    "url": "index-TI4jfHqd.js",
     "revision": null
   }, {
-    "url": "index-DgE1KGMt.js",
+    "url": "index-CqJTIw0E.css",
     "revision": null
   }, {
     "url": "icon.svg",
@@ -126,7 +126,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "e2446ebbb5c2a139181f8c1679fc0485"
   }, {
     "url": "manifest.webmanifest",
-    "revision": "c2995ac4a278d95843bd8fd8c9d68c36"
+    "revision": "879fc0b79ddbb92402e5d839d8b03692"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
